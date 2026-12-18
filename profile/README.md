@@ -34,7 +34,7 @@ No app to install and no sign-up needed to start: open a book in the browser on 
 - Students preparing for IELTS or study abroad who need more reading practice.
 - Teachers looking for free extensive-reading material at a known level.
 
-The interface is available in English, Russian, Spanish, German, French, Italian, Czech and Finnish.
+The interface is available in English, Czech, Finnish, French, German, Italian, Russian and Spanish.
 
 ## Links
 
